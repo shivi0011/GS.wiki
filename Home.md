@@ -1,15 +1,17 @@
 Welcome to the GS wiki!
 
 `hiii this is inline`
-baasafsdfasf aqsafsdfasd
+<h1> heading </h1>
 
-    tthiasidasd tasdas ataqtar
-asdafsdafs
-asdfasda
-asdafsd
+<details> 
+  <summary>Q1: What is the best Language in the World? </summary>
+   <p> A1: JavaScript </p> 
+</details>
 
-[asdafsdafsdaasd asdfasdfasafs
-asdfasdfasdfasd]
-
+<details> 
+  <h2>Q1: What is the best Language in the World?</h2>
+   <p> <li>A1: JavaScript </li>
+<li>A1: JavaScript </li></p> 
+</details>
 
 
