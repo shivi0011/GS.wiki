@@ -10,8 +10,8 @@ Welcome to the GS wiki!
 <h1> heading </h1>
 
 <any>
-<something>kaa kahe... </something>
-<p> kahe... </p>
+<summary>kaa kahe... </summary>
+<p> A1: kahe... </p>
 </any>
    
 
