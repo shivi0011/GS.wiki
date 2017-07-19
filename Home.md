@@ -9,6 +9,11 @@ Welcome to the GS wiki!
 `hiii this is inline`
 <h1> heading </h1>
 
+<any>
+
+</any>
+   <something>kaa kahe... </something>
+
 <details> 
   <summary>Q1: What is the best Language in the World? </summary>
    <p> A1: JavaScript </p> 
