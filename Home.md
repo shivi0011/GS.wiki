@@ -11,7 +11,7 @@ Welcome to the GS wiki!
 
 <any>
 <something>kaa kahe... </something>
-<some> kahe... </some>
+<p> kahe... </p>
 </any>
    
 
