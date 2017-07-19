@@ -10,9 +10,10 @@ Welcome to the GS wiki!
 <h1> heading </h1>
 
 <any>
-
+<something>kaa kahe... </something>
+<some> kahe... </some>
 </any>
-   <something>kaa kahe... </something>
+   
 
 <details> 
   <summary>Q1: What is the best Language in the World? </summary>
